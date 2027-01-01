@@ -67,7 +67,7 @@ The dataset contains 1,200 synthetic retail sales records.
 
 ### Dataset Preview
 
-![Dataset Preview](images/dataset-preview.png)
+![Dataset Preview](images/excel-screenshot.jpg)
 
 ## 📈 Data Analysis Performed
 
@@ -92,7 +92,7 @@ The Excel dashboard presents important business metrics and visualizations in on
 
 ### Dashboard Preview
 
-![Retail Sales Dashboard](images/dashboard-screenshot.png)
+![Retail Sales Dashboard](images/dashboard-screenshot.jpg)
 
 ### Key Performance Indicators (KPIs)
 
