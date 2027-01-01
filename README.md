@@ -1,44 +1,164 @@
-# Retail Sales Analysis Using Microsoft Excel (2027)
+# 📊 Retail Sales Data Analysis Using Microsoft Excel
 
-## Project overview
-Analyze a fictional retail business using Microsoft Excel. Explore sales, profitability, product/category contribution, regional performance, and monthly trends.
+![Project Banner](images/project-banner.png)
 
-**Dataset:** 1,200 synthetic order records from January 2025 to December 2026. No real customer or company data is used.
+## 📌 Project Overview
 
-## Business questions
-1. What are total revenue, total profit, order count, and units sold?
-2. Which region generates the highest revenue and profit?
-3. Which product category contributes most to revenue?
-4. How does revenue change month by month?
-5. What are the average order value and profit margin?
-6. Which products or regions may need closer attention?
+This project focuses on analyzing retail sales data using Microsoft Excel to understand business performance, sales trends, profitability, and regional performance.
 
-## Excel skills demonstrated
-- Data cleaning, formatting, sorting, and filtering
-- Formulas: SUM, COUNTA, AVERAGE, IF, SUMIFS, COUNTIFS
+The project uses a sample dataset containing **1,200 sales records** covering 2025–2026. Data analysis techniques, Excel formulas, PivotTables, PivotCharts, and dashboard visualization are used to generate meaningful business insights.
+
+## 🎯 Project Objectives
+
+- Analyze overall sales and revenue performance.
+- Calculate total profit and profit margins.
+- Identify the best-performing sales regions.
+- Analyze product and category performance.
+- Understand monthly sales trends.
+- Create an interactive Excel dashboard.
+- Generate meaningful business insights for decision-making.
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data Analysis |
+| Excel Formulas | Calculations |
+| PivotTables | Data Summarization |
+| PivotCharts | Data Visualization |
+| Excel Dashboard | Business Reporting |
+| CSV | Dataset Storage |
+
+## 📂 Project Structure
+
+```text
+retail-sales-analysis-excel/
+│
+├── Retail_Sales_Analysis.xlsx
+│
+├── retail_sales_dataset.csv
+│
+├── README.md
+│
+└── images/
+    ├── project-banner.png
+    ├── dataset-preview.png
+    └── dashboard-screenshot.png
+```
+
+## 📁 Dataset Description
+
+The dataset contains 1,200 synthetic retail sales records.
+
+| Column | Description |
+|---|---|
+| Order ID | Unique order identification |
+| Order Date | Date of purchase |
+| Region | Sales region |
+| City | Customer city |
+| Category | Product category |
+| Product | Product name |
+| Quantity | Number of units sold |
+| Unit Price | Price per unit |
+| Discount | Discount percentage |
+| Revenue | Total sales revenue |
+| Cost | Product cost |
+| Profit | Revenue minus cost |
+
+### Dataset Preview
+
+![Dataset Preview](images/dataset-preview.png)
+
+## 📈 Data Analysis Performed
+
+### 1. Sales Analysis
+Analyzed total revenue, order volume, and overall sales performance.
+
+### 2. Profit Analysis
+Calculated total profit, product costs, and profit margins.
+
+### 3. Regional Analysis
+Compared sales performance across different geographical regions.
+
+### 4. Product Analysis
+Identified product and category contributions to overall revenue.
+
+### 5. Monthly Sales Analysis
+Analyzed monthly revenue trends to understand business performance over time.
+
+## 📊 Excel Dashboard
+
+The Excel dashboard presents important business metrics and visualizations in one place.
+
+### Dashboard Preview
+
+![Retail Sales Dashboard](images/dashboard-screenshot.png)
+
+### Key Performance Indicators (KPIs)
+
+- Total Revenue
+- Total Profit
+- Total Orders
+- Units Sold
+- Average Order Value
+- Profit Margin
+
+### Dashboard Visualizations
+
+- Revenue by Region – Column Chart
+- Revenue by Category – Pie Chart
+- Monthly Revenue Trend – Line Chart
+
+## 💡 Business Insights
+
+The analysis helps identify:
+
+- High-performing sales regions.
+- Profitable product categories.
+- Monthly sales patterns.
+- Revenue and profitability trends.
+- Areas where business performance can improve.
+
+## 🚀 How to Run the Project
+
+1. Download or clone this GitHub repository.
+2. Open `Retail_Sales_Analysis.xlsx` using Microsoft Excel.
+3. Navigate to the `Sales_Data` worksheet.
+4. Explore the dataset and summary sheets.
+5. Create additional PivotTables and PivotCharts.
+6. Explore the Dashboard worksheet.
+7. Use the dataset to practise your own analysis.
+
+## 📚 Skills Demonstrated
+
+- Microsoft Excel
+- Data Cleaning
+- Data Analysis
+- Data Visualization
 - PivotTables and PivotCharts
-- KPI reporting and dashboard charts
-- Business insights and recommendations
+- Dashboard Development
+- Business Intelligence
+- Business Reporting
+- Analytical Thinking
 
-## Files
-- `Retail_Sales_Analysis.xlsx` — source data, summary sheets, KPI dashboard, and charts.
-- `retail_sales_dataset.csv` — raw dataset.
-- `README.md` — project documentation.
+## 👨‍💻 Author
 
-## How to use
-1. Open `Retail_Sales_Analysis.xlsx` in Microsoft Excel.
-2. Review the `Sales_Data` sheet and inspect filters and data types.
-3. Explore the `Dashboard` and summary sheets.
-4. To create interactive PivotTables, select a cell in `Sales_Data` → Insert → Table → Insert → PivotTable → New Worksheet.
-5. Suggested PivotTable layouts:
-   - Region performance: Rows = Region; Values = Sum of Revenue (INR), Sum of Profit (INR).
-   - Category performance: Rows = Category; Columns = Region; Values = Sum of Revenue (INR).
-   - Monthly trend: Rows = Order Date (group by Months and Years); Values = Sum of Revenue (INR).
-   - Product performance: Rows = Product; Values = Sum of Revenue (INR), Sum of Quantity.
-6. Add Region and Category slicers to make your PivotTables interactive (where supported).
+**Alwin Codexstar**
 
-## Analysis deliverables
-After exploring the workbook, add 3–5 evidence-based findings and 2–3 practical recommendations here. For example, identify the strongest region, highest-revenue category, and any noticeable monthly trend. Use your own PivotTable results rather than guessing.
+Aspiring Data Analyst | Web Developer | SEO Analyst
 
-## Important note
-All records are synthetic and created for learning and portfolio demonstration. This project is not based on an actual company's sales.
+GitHub: [Alwin Codexstar](https://github.com/alwin-codexstar)
+
+Portfolio: [Personal Portfolio](https://github.com/alwin-codexstar)
+
+## 📄 License
+
+This project is available under the MIT License.
+
+## ⚠️ Disclaimer
+
+This project uses synthetic sales data created for educational, learning, and portfolio demonstration purposes. It does not represent the actual sales records of any company.
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository!
