@@ -1,6 +1,6 @@
 # 📊 Retail Sales Data Analysis Using Microsoft Excel
 
-![Project Banner](images/project-banner.png)
+![Project Banner](images/project-banner.jpg)
 
 ## 📌 Project Overview
 
@@ -67,7 +67,7 @@ The dataset contains 1,200 synthetic retail sales records.
 
 ### Dataset Preview
 
-![Dataset Preview](images/excel-screenshot.jpg)
+![Dataset Preview](images/dataset-screenshot.jpg)
 
 ## 📈 Data Analysis Performed
 
